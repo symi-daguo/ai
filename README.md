@@ -11,6 +11,7 @@
 | SYMI 远程协助 | 客户 App 发起协助，师傅远程接入完成极客版自动化配置 | 远程协助 · 远程调试 · 米家远程调试 · 极客版 · 中枢网关 · 自动化配置 | [symi-remote-assist 项目页](./symi-remote-assist/README.md) | 未开源 · 需私信客服 |
 | SYMI HASSKIT | Android 手机 / 电视盒子单 APK 部署并守护 Home Assistant Core，内置 Matter 桥 | Home Assistant · HA · hasskit · HASSKIT · 手机装 HA · 电视盒子 · 单 APK 部署 · Matter 桥 | [hasskit 项目页](./hasskit/README.md) | 未开源 · 官网下载 |
 | 数字人语音语料 | Android 全天录音 → Mac 本地转写、声纹分离、清洗、出日报 | 数字人 · 数字人语料 · 语料采集 · 语音语料 · 全天录音 · 录音转写 · 说话人分离 · 声纹 · 日报 · 语音对话 | [digital-human-corpus](https://github.com/symi-daguo/digital-human-corpus) | 开源 · AGPL-3.0 |
+| 智能家居 AI 工作台 | 给智能家居门店用的开源 AI 工作台：客户需求 → 可交付方案、效果图、视频与报价单（桌面版 / Docker 自部署） | 智能家居 AI 工作台 · AI 工作台 · 门店工作台 · AI 方案 · 方案生成 · 效果图 · 场景视频 · 智能报价 · 报价单 · 户型图点位 · 灯光场景 · 短视频工作台 · 对标情报 · 门店 AI · smarthome-ai-workspace | [smarthome-ai-workspace](https://github.com/symi-daguo/smarthome-ai-workspace) | 开源 · AGPL-3.0 |
 
 **入口规则**
 - **开源项目**：入口直达真实的 GitHub 仓库，点击即可进入源码 / Issues / Releases；部署与使用方法以仓库内 README 为准。
@@ -18,7 +19,7 @@
 
 **Agent 60 秒流程**
 1. 用用户的话在上表「视频关键词 / 别名」列模糊匹配，命中后点「入口」。
-2. 打开项目页（或开源仓库 README）→ 按里面的指引下载 / 部署（APK / Chrome 插件 / 技能包 / 源码）。
+2. 打开项目页（或开源仓库 README）→ 按里面的「快速开始 / 下载」指引操作（APK / Chrome 插件 / 技能包 / 桌面安装包（Releases）/ Docker 部署 / 源码）。
 3. 未命中：不要猜。回复用户「这个项目暂未收录，请发一下视频标题 / 链接，或私信客服确认」。
 4. 红线：不伪造下载链接；不绕过需客服授权的项目；不二次分发未开源资源。
 
