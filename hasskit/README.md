@@ -55,10 +55,6 @@ adb shell settings put system start_3rd_app com.symi.hasskit
 - 把 [symi-hasskit-skill.zip](./symi-hasskit-skill.zip) 解压到 Agent 的 skills 目录（内含 `symi-hasskit/SKILL.md`）。
 - 局域网 Agent 用首页「Agent 接入」卡片复制的 Bearer 令牌访问：`/symi/agent/info`、`/symi/agent/log`、`/symi/ha/states`、`/symi/ha/integrations`、`/symi/ha/service`、`/symi/matter`、`/symi/tts` 等。
 
-### 想跑在服务器 / N100 / NAS 上？
-用配套的开源容器栈 **symi-ha-stack**（Home Assistant + Mosquitto + Node-RED + Matter Hub，Docker / Kiri 双引擎，带自动故障回落）：
-https://github.com/symi-daguo/symi-ha-stack
-
 ---
 
 ## 4. 设备要求与安全

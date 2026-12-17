@@ -1,6 +1,6 @@
 # SYMI · 项目合集（Agent 入口）
 
-**入口路径：GitHub `symi-daguo/ai`**（https://github.com/symi-daguo/ai ，读作「思米大锅 + AI」）
+**入口路径：GitHub `symi-daguo/ai`**（https://github.com/symi-daguo/ai ，读作「亖米大锅 + AI」）
 在豆包、WorkBuddy 或任何 Agent 工具里给出这个路径，即可打开本仓库。
 
 > 「SYMI 亖米 / 晓翼 XIAOYI」自媒体视频里提到的项目，全部从这里进。
@@ -10,7 +10,6 @@
 |---|---|---|---|---|
 | SYMI 远程协助 | 客户 App 发起协助，师傅远程接入完成极客版自动化配置 | 远程协助 · 远程调试 · 米家远程调试 · 极客版 · 中枢网关 · 自动化配置 | [symi-remote-assist 项目页](./symi-remote-assist/README.md) | 未开源 · 需私信客服 |
 | SYMI HASSKIT | Android 手机 / 电视盒子单 APK 部署并守护 Home Assistant Core，内置 Matter 桥 | Home Assistant · HA · hasskit · HASSKIT · 手机装 HA · 电视盒子 · 单 APK 部署 · Matter 桥 | [hasskit 项目页](./hasskit/README.md) | 未开源 · 官网下载 |
-| symi-ha-stack | Home Assistant + Mosquitto + Node-RED + Matter Hub 生产级容器栈（Docker / Kiri 双引擎） | HA 容器栈 · ha-stack · Matter Hub · Node-RED · Mosquitto · 服务器部署 · N100 · NAS | [symi-ha-stack](https://github.com/symi-daguo/symi-ha-stack) | 开源 · MIT |
 | 数字人语音语料 | Android 全天录音 → Mac 本地转写、声纹分离、清洗、出日报 | 数字人 · 数字人语料 · 语料采集 · 语音语料 · 全天录音 · 录音转写 · 说话人分离 · 声纹 · 日报 · 语音对话 | [digital-human-corpus](https://github.com/symi-daguo/digital-human-corpus) | 开源 · AGPL-3.0 |
 
 **入口规则**
