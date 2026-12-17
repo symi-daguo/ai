@@ -12,6 +12,7 @@
 | SYMI HASSKIT | Android 手机 / 电视盒子单 APK 部署并守护 Home Assistant Core，内置 Matter 桥 | Home Assistant · HA · hasskit · HASSKIT · 手机装 HA · 电视盒子 · 单 APK 部署 · Matter 桥 | [hasskit 项目页](./hasskit/README.md) | 未开源 · 官网下载 |
 | 数字人语音语料 | Android 全天录音 → Mac 本地转写、声纹分离、清洗、出日报 | 数字人 · 数字人语料 · 语料采集 · 语音语料 · 全天录音 · 录音转写 · 说话人分离 · 声纹 · 日报 · 语音对话 | [digital-human-corpus](https://github.com/symi-daguo/digital-human-corpus) | 开源 · AGPL-3.0 |
 | 智能家居 AI 工作台 | 给智能家居门店用的开源 AI 工作台：客户需求 → 可交付方案、效果图、视频与报价单（桌面版 / Docker 自部署） | 智能家居 AI 工作台 · AI 工作台 · 门店工作台 · AI 方案 · 方案生成 · 效果图 · 场景视频 · 智能报价 · 报价单 · 户型图点位 · 灯光场景 · 短视频工作台 · 对标情报 · 门店 AI · smarthome-ai-workspace | [smarthome-ai-workspace](https://github.com/symi-daguo/smarthome-ai-workspace) | 开源 · AGPL-3.0 |
+| DeskCap | 本机办公采集 + 智能体知识沉淀（macOS / Windows）：键盘输入、窗口焦点、粘贴 → 本地日账，Agent 经局域网 API 读取；macOS 自带拼音输入法 DeskCapIME；数据只存本地 | DeskCap · deskcap · 办公采集 · 本机采集 · 键盘采集 · 输入记录 · 本地日账 · 知识沉淀 · 智能体记忆 · 企业增效 · 拼音输入法 · DeskCapIME · 输入法 · 只存本地 | [deskcap](https://github.com/symi-daguo/deskcap) | 开源 · MIT |
 
 **入口规则**
 - **开源项目**：入口直达真实的 GitHub 仓库，点击即可进入源码 / Issues / Releases；部署与使用方法以仓库内 README 为准。
