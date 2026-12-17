@@ -6,19 +6,20 @@
 - **状态**：未开源（闭源）｜对合作师傅及其服务的客户免费开放
 - **视频关键词**：远程协助、远程调试、米家远程调试、极客版、极客版自动化、中枢网关、自动化配置、SYMI 远程协助、geek
 - **支持平台**：客户：Android 手机 / 平板 / 电视盒子；师傅：Windows / macOS 的 Chrome（>= 116）
-- **当前版本**：V1.2.10
+- **当前版本**：V1.2.12
+- **V1.2.12 更新要点**：兼容正式版 Chrome 159；新 Chrome 配置 / 新电脑支持「重新配对（不清除本地项目数据）」；极客规则保存后自动同步网关运行时启停；授权测试房间真实闭环与安卓真机覆盖安装复验通过。
 
 ---
 
 ## 1. 下载（二选一）
 
-### A. 本文件夹直接下载（与官网同版本镜像，点击即可下载）
+### A. 本文件夹直接下载（V1.2.12，与官网同版本镜像，点击即可下载）
 
 | 文件 | 给谁用 | 用途 |
 |---|---|---|
-| [SYMI-remote-assist-V1.2.10.apk](./SYMI-remote-assist-V1.2.10.apk) | 客户手机 / 平板 / 电视盒子 | 发起远程协助、接收授权与投屏 |
-| [SYMI-Geek-Bridge-1.2.10.zip](./SYMI-Geek-Bridge-1.2.10.zip) | 师傅 / 客户电脑 | Chrome 插件 + MCP 桥（解压后含 `extension/` 与 `bridge/`） |
-| [SYMI-Skills-V1.2.10.zip](./SYMI-Skills-V1.2.10.zip) | 师傅的 Agent | 完整技能包（4 个师傅技能：geek-agent / geek-automation / remote-assist / scene-sync） |
+| [SYMI-remote-assist-V1.2.12.apk](./SYMI-remote-assist-V1.2.12.apk) | 客户手机 / 平板 / 电视盒子 | 发起远程协助、接收授权与投屏 |
+| [SYMI-Geek-Bridge-1.2.12.zip](./SYMI-Geek-Bridge-1.2.12.zip) | 师傅 / 客户电脑 | Chrome 插件 + MCP 桥（解压后含 `extension/` 与 `bridge/`） |
+| [SYMI-Skills-V1.2.12.zip](./SYMI-Skills-V1.2.12.zip) | 师傅的 Agent | 完整技能包（4 个师傅技能：geek-agent / geek-automation / remote-assist / scene-sync） |
 
 ### B. 官网下载（始终最新，推荐）
 
@@ -33,7 +34,7 @@
 - 版本查询：https://relay.gw.cnsymi.cn/api/ota/latest
 - SYMI 主站：https://cnsymi.cn/
 
-> 版本号以官网后续发布为准；本文件夹里的文件与官网同版本（更新时替换文件名中的版本号）。
+> 版本号以官网后续发布为准；本文件夹里的 V1.2.12 三个文件与官网当前版本（`/guide/apk`、`/guide/extension`、`/guide/skill.zip`）SHA-256 一致。
 
 ---
 
@@ -59,7 +60,7 @@
 
 ### 师傅 / 工程师
 1. 找管理员 / 客服开通控制台账号 → 登录 https://relay.gw.cnsymi.cn/console 获取自己的 Agent 密钥。
-2. 下载 Chrome 插件 zip 解压到固定目录 → 打开 `chrome://extensions` → 开启「开发者模式」→「加载已解压的扩展程序」→ 选择 `extension/` 目录。
+2. 下载 Chrome 插件 zip 解压到固定目录 → 打开 `chrome://extensions` → 开启「开发者模式」→「加载已解压的扩展程序」→ 选择 `extension/` 目录。旧版升级请解压覆盖原目录后在扩展页点击刷新；新电脑或新 Chrome 配置如提示配对不一致，点扩展 popup 的「重新配对（不清除本地项目数据）」。
 3. 在 `bridge/` 目录执行 `npm ci --omit=dev`，然后 `npm start`（或由 Agent 拉起 MCP 桥）。
 4. 下载完整技能包，解压到 Agent 的 skills 目录 → 新开一次会话生效。
 5. 扩展角标显示 ON 后，让 Agent 用 `geek_status` / `geek_session` 开工。
@@ -73,6 +74,7 @@
 
 - **为什么要联系客服？** → 师傅码、控制台账号、Agent 密钥均由管理员按人开通。
 - **Chrome 插件怎么装？** → 解压 zip → `chrome://extensions` → 开发者模式 → 加载已解压的扩展程序 → 选 `extension/` 目录。
+- **Chrome 正式版加载旧插件失败 / 配对不一致？** → 升级到 V1.2.12；在 `chrome://extensions` 刷新后重新打开扩展 popup，必要时点「重新配对（不清除本地项目数据）」。
 - **App 怎么升级？** → App 内「检查更新」走 OTA；或回官网下载最新 APK。
 - **安全边界** → 不采集客户数据、不保存屏幕截图与输入正文、不碰客户账号密码；客户点「结束协助」即断开。
 - **还有源码吗？** → 源码仓库为私有（仅授权可见）：https://github.com/symi-daguo/symi-remote-assist
@@ -84,3 +86,5 @@
 | 版本 | 日期 | 说明 |
 |---|---|---|
 | V1.2.10 | 2026-12-17 | 本文件夹首次收录：APK、Chrome 插件、技能包（与官网 V1.2.10 哈希一致） |
+| V1.2.11 | 2026-12-17 | 可见 Chrome 两标签页快路径、重新配对、真实场景 / 极客写入验收与工作台响应式加固（未单独收录） |
+| V1.2.12 | 2026-12-17 | 当前收录：正式版 Chrome 159 兼容、新 Chrome 配置重新配对恢复、极客规则启停同步；三个文件与官网 V1.2.12 哈希一致 |
