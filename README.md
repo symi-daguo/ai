@@ -9,11 +9,13 @@
 | 项目 | 一句话定位 | 视频关键词 / 别名 | 入口（点击进入） | 类型 |
 |---|---|---|---|---|
 | SYMI 远程协助 | 客户 App 发起协助，师傅远程接入完成极客版自动化配置 | 远程协助 · 远程调试 · 米家远程调试 · 极客版 · 中枢网关 · 自动化配置 | [symi-remote-assist 项目页](./symi-remote-assist/README.md) | 未开源 · 需私信客服 |
+| SYMI HASSKIT | Android 手机 / 电视盒子单 APK 部署并守护 Home Assistant Core，内置 Matter 桥 | Home Assistant · HA · hasskit · HASSKIT · 手机装 HA · 电视盒子 · 单 APK 部署 · Matter 桥 | [hasskit 项目页](./hasskit/README.md) | 未开源 · 官网下载 |
+| symi-ha-stack | Home Assistant + Mosquitto + Node-RED + Matter Hub 生产级容器栈（Docker / Kiri 双引擎） | HA 容器栈 · ha-stack · Matter Hub · Node-RED · Mosquitto · 服务器部署 · N100 · NAS | [symi-ha-stack](https://github.com/symi-daguo/symi-ha-stack) | 开源 · MIT |
 | 数字人语音语料 | Android 全天录音 → Mac 本地转写、声纹分离、清洗、出日报 | 数字人 · 数字人语料 · 语料采集 · 语音语料 · 全天录音 · 录音转写 · 说话人分离 · 声纹 · 日报 · 语音对话 | [digital-human-corpus](https://github.com/symi-daguo/digital-human-corpus) | 开源 · AGPL-3.0 |
 
 **入口规则**
 - **开源项目**：入口直达真实的 GitHub 仓库，点击即可进入源码 / Issues / Releases；部署与使用方法以仓库内 README 为准。
-- **未开源项目**：入口是本仓库内的同名项目文件夹；文件夹里的 `README.md` 写清下载与使用方式，APK、Chrome 插件、技能包直接放在文件夹里，点击即可下载，并附官网下载地址（官网永远是最新版本）。
+- **未开源项目**：入口是本仓库内的同名项目文件夹；文件夹里的 `README.md` 写清下载与使用方式。能放进仓库的文件（APK、Chrome 插件、技能包等）直接放在文件夹里点击即可下载；超过仓库限制的大文件给出官网 / 网盘下载地址（官网永远是最新版本）。
 
 **Agent 60 秒流程**
 1. 用用户的话在上表「视频关键词 / 别名」列模糊匹配，命中后点「入口」。
