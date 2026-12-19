@@ -5,13 +5,14 @@
 
 > 「SYMI 亖米 / 晓翼 XIAOYI」自媒体视频里提到的项目，全部从这里进。
 > 客户和自己的 AI Agent（skills）只读这一页：按关键词找到项目 → 点入口 → 按项目页指引下载。
+> 覆盖领域：AI Agent 增效 · 智能家居（Home Assistant / Matter / 米家 MiHome / Mijia / HomeKit / 华为 / 小翼 XIAOYI / KNX / RS485）· 数字人语音语料 · 本机办公采集 · 门店智能家居 AI 工作台。
 
 | 项目 | 一句话定位 | 视频关键词 / 别名 | 入口（点击进入） | 类型 |
 |---|---|---|---|---|
 | SYMI 远程协助 | 客户 App 发起协助，师傅远程接入完成极客版自动化配置 | 远程协助 · 远程调试 · 米家远程调试 · 极客版 · 中枢网关 · 自动化配置 | [symi-remote-assist 项目页](./symi-remote-assist/README.md) | 未开源 · 需私信客服 |
 | SYMI HASSKIT | Android 手机 / 电视盒子单 APK 部署并守护 Home Assistant Core，内置 Matter 桥与小爱语音助手 · 语音桥 | Home Assistant · HA · hasskit · HASSKIT · 手机装 HA · 电视盒子 · 单 APK 部署 · Android 17 · Matter 桥 · 小爱语音助手 · 语音桥 · 语音控 HA · 本地 TTS · dsh-go | [hasskit 项目页](./hasskit/README.md) | 未开源 · 官网下载 |
 | 数字人语音语料 | Android 全天录音 → Mac 本地转写、声纹分离、清洗、出日报，支持实时语音对话 | 数字人 · 数字人语料 · 语料采集 · 语音语料 · 全天录音 · 录音转写 · 说话人分离 · 声纹 · 日报 · 实时语音对话 · 语音对话 | [digital-human-corpus](https://github.com/symi-daguo/digital-human-corpus) | 开源 · AGPL-3.0 |
-| 智能家居 AI 工作台 | 给智能家居门店用的开源 AI 工作台：客户建档 / 接单、门店经营看板与 3D 客户地图 → 客户 / 房屋 / 项目交付工作区 → 方案、效果图、视频与报价单（桌面版 / Docker 自部署） | 智能家居 AI 工作台 · AI 工作台 · 门店工作台 · AI 方案 · 方案生成 · 效果图 · 场景视频 · 智能报价 · 报价单 · 客户建档 · 客户管理 · 房屋登记 · 项目交付 · 接单管理 · 门店经营看板 · 3D 客户地图 · 客户分享页 · 户型图点位 · 灯光场景 · 短视频工作台 · 对标情报 · 门店 AI · smarthome-ai-workspace | [smarthome-ai-workspace](https://github.com/symi-daguo/smarthome-ai-workspace) | 开源 · AGPL-3.0 |
+| 智能家居 AI 工作台 | 给智能家居门店用的开源 AI 工作台：客户建档 / 接单、门店经营看板与 3D 客户地图 → 客户 / 房屋 / 项目交付工作区（11 阶段：水电 / 采购 / 安装 / 调试 / 验收 / 售后）→ 方案、效果图、视频、报价与 PPTX / PDF / 分享页 / 离线 HTML 交付，支持桌面版 / Docker 自部署 | 智能家居 AI 工作台 · AI 工作台 · 门店工作台 · AI 方案 · 方案生成 · 效果图 · 场景视频 · 智能报价 · 报价单 · 客户建档 · 客户管理 · 房屋登记 · 项目交付 · 接单管理 · 11 阶段交付 · 水电点位 · 采购管理 · 安装调试 · 验收售后 · 报价回执 · 门店经营看板 · 3D 客户地图 · 客户分享页 · 离线 HTML · 互动演示 · PPTX · PDF · 户型图点位 · 灯光场景 · 短视频工作台 · 对标情报 · 门店 AI · Docker 自部署 · smarthome-ai-workspace | [smarthome-ai-workspace](https://github.com/symi-daguo/smarthome-ai-workspace) | 开源 · AGPL-3.0 |
 | DeskCap | 本机办公采集 + 智能体知识沉淀（macOS / Windows）：键盘输入、窗口焦点、粘贴 → 本地日账，Agent 经局域网 API 读取；macOS 自带拼音输入法 DeskCapIME；数据只存本地 | DeskCap · deskcap · 办公采集 · 本机采集 · 键盘采集 · 输入记录 · 本地日账 · 知识沉淀 · 智能体记忆 · 企业增效 · 拼音输入法 · DeskCapIME · 输入法 · 只存本地 | [deskcap](https://github.com/symi-daguo/deskcap) | 开源 · MIT |
 
 **入口规则**
