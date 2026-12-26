@@ -22,7 +22,7 @@
 
 | 入口 | 地址 | 实测状态 |
 |---|---|---|
-| 官网首页（下载总页，当前 0.1.22） | https://hasskit.cnsymi.cn/ | 200 · text/html · 29,898 字节 |
+| 官网首页（下载总页，当前 0.1.22） | https://hasskit.cnsymi.cn/ | 200 · text/html · 29,782 字节 |
 | 能力介绍 | https://hasskit.cnsymi.cn/#features | 200（首页锚点 `#features`） |
 | 使用要求 | https://hasskit.cnsymi.cn/#requirements | 200（首页锚点 `#requirements`） |
 | 快速开始 | https://hasskit.cnsymi.cn/#quickstart | 200（首页锚点 `#quickstart`） |
