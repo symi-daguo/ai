@@ -27,7 +27,7 @@
 
 | 项目 | 官网 / 在线预览 | 演示、图片与下载入口 | 说明 |
 |---|---|---|---|
-| SYMI 远程协助 | [使用指南](https://relay.gw.cnsymi.cn/guide) · [控制台](https://relay.gw.cnsymi.cn/console) | [演示页](https://relay.gw.cnsymi.cn/demo/)（封面图 [cover.jpg](https://relay.gw.cnsymi.cn/demo/cover.jpg)，演示视频 [MP4](https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.mp4) / [WebM](https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.webm)）· [流程看板](https://relay.gw.cnsymi.cn/flow) · [条款与隐私](https://relay.gw.cnsymi.cn/legal) | 控制台需客服开通账号；官网下载直链（APK / 插件 / 技能包）见项目页 |
+| SYMI 远程协助 | [使用指南](https://relay.gw.cnsymi.cn/guide) · [控制台](https://relay.gw.cnsymi.cn/console) | [演示页](https://relay.gw.cnsymi.cn/demo/)（封面图 [cover.jpg](https://relay.gw.cnsymi.cn/demo/cover.jpg)，演示视频 [MP4](https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.mp4) / [WebM](https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.webm)；视频录制于 2026-12-14，演示界面为旧版本，最新界面以使用指南为准）· [流程看板](https://relay.gw.cnsymi.cn/flow) · [条款与隐私](https://relay.gw.cnsymi.cn/legal) | 控制台需客服开通账号；官网下载直链（APK / 插件 / 技能包）见项目页 |
 | SYMI HASSKIT | [官网首页](https://hasskit.cnsymi.cn/)（下载总页） | 品牌图标 [icon-512.png](https://hasskit.cnsymi.cn/icon-512.png)；APK 与三个技能包官网直链见项目页 | 官网与本地页面逐字节一致；旧版直链均已 404 |
 | 数字人语音语料 | 暂无 | 入口：[GitHub 仓库](https://github.com/symi-daguo/digital-human-corpus) 与 Releases（桌面版 `desktop-v0.0.20`） | 无演示站与截图 |
 | Open Smart Space | [在线预览](https://www.cnsymi.cn/open-smart-space/) | 11 张界面实拍 WebP，代表图：[工作台](https://www.cnsymi.cn/open-smart-space/assets/workbench.webp) · [方案设计器](https://www.cnsymi.cn/open-smart-space/assets/plan-designer.webp) · [3D 数字孪生](https://www.cnsymi.cn/open-smart-space/assets/hero-3d.webp) | 静态实拍页，支持 Tab 切换与点击放大；本地 Docker 栈可运行演示环境 |

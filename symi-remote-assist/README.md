@@ -16,7 +16,7 @@
 | SYMI 主站 | https://cnsymi.cn/ | 品牌与其他项目入口 |
 | 使用指南 | https://relay.gw.cnsymi.cn/guide | 安装、角色流程与 Agent 协作说明 |
 | 控制台 | https://relay.gw.cnsymi.cn/console | 师傅登录、认领客户码、查看协助记录（需客服开通账号） |
-| 在线演示 | https://relay.gw.cnsymi.cn/demo/ | 演示页含演示视频与流程要点 |
+| 在线演示 | https://relay.gw.cnsymi.cn/demo/ | 演示页含演示视频与流程要点（视频录制于 2026-12-14，演示界面为旧版本，最新界面以使用指南为准） |
 | 流程看板 | https://relay.gw.cnsymi.cn/flow | 交付流程可视化 |
 | 条款与隐私政策 | https://relay.gw.cnsymi.cn/legal | 用户条款与隐私说明 |
 | 单页 Skill | https://relay.gw.cnsymi.cn/guide/skill.md | 师傅 Agent 技能说明（Markdown） |
@@ -25,10 +25,12 @@
 | 健康检查 | https://relay.gw.cnsymi.cn/health | 返回 `ok:true` 与服务端版本号 |
 | 演示封面图 | https://relay.gw.cnsymi.cn/demo/cover.jpg | 演示视频封面（JPEG） |
 | 控制台背景图 | https://relay.gw.cnsymi.cn/ui/login-bg.jpg?v=V1.2.28 | 控制台登录页背景（JPEG） |
-| 演示视频（MP4） | https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.mp4 | 主流程演示视频 |
-| 演示视频（WebM） | https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.webm | 同上视频的 WebM 版本 |
+| 演示视频（MP4） | https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.mp4 | 主流程演示视频（录制于 2026-12-14，演示界面为旧版本，最新界面以使用指南为准） |
+| 演示视频（WebM） | https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.webm | 同上视频的 WebM 版本（同为旧版界面，最新界面以使用指南为准） |
 
 > 主站上的开源项目「Open Smart Space」为另一项目，预览入口：https://cnsymi.cn/open-smart-space/ ，与本项目互不依赖。
+>
+> 说明：演示视频录制于 2026-12-14，未覆盖 V1.2.24+ 新界面；最新界面与操作说明请以线上使用指南和流程看板为准。
 
 ---
 
