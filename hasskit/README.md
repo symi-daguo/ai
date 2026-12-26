@@ -14,10 +14,57 @@
 
 ---
 
+## 官网与在线预览（2026-12-26 实测）
+
+> 下表 URL 均于 2026-12-26 实测：状态码、Content-Type 与大小已核对；图片资源 HTTP 200 且为 `image/*`、字节数非 0。
+
+### 官网与页面锚点
+
+| 入口 | 地址 | 实测状态 |
+|---|---|---|
+| 官网首页（下载总页，当前 0.1.22） | https://hasskit.cnsymi.cn/ | 200 · text/html · 29,633 字节 |
+| 能力介绍 | https://hasskit.cnsymi.cn/#features | 200（首页锚点 `#features`） |
+| 使用要求 | https://hasskit.cnsymi.cn/#requirements | 200（首页锚点 `#requirements`） |
+| 快速开始 | https://hasskit.cnsymi.cn/#quickstart | 200（首页锚点 `#quickstart`） |
+| Matter 桥步骤 | https://hasskit.cnsymi.cn/#matter | 200（首页锚点 `#matter`） |
+| dsh-go 说明 | https://hasskit.cnsymi.cn/#dshgo | 200（首页锚点 `#dshgo`） |
+| 配套项目 | https://hasskit.cnsymi.cn/#repos | 200（首页锚点 `#repos`） |
+| Agent 接入 | https://hasskit.cnsymi.cn/#agent | 200（首页锚点 `#agent`） |
+| 下载 | https://hasskit.cnsymi.cn/#download | 200（首页锚点 `#download`） |
+| 技能包 | https://hasskit.cnsymi.cn/#skills | 200（首页锚点 `#skills`） |
+| 版本记录 | https://hasskit.cnsymi.cn/#releases | 200（首页锚点 `#releases`） |
+
+### 下载入口
+
+| 文件 | 官网直链 | 本仓镜像 |
+|---|---|---|
+| APK（0.1.22，578,203,243 字节） | https://hasskit.cnsymi.cn/download/symi-hasskit-0.1.22.apk | 不在仓库（超过 GitHub 单文件限制） |
+| 主技能包 | https://hasskit.cnsymi.cn/download/symi-hasskit-skill.zip | [symi-hasskit-skill.zip](./symi-hasskit-skill.zip) |
+| 3D Home 技能包 | https://hasskit.cnsymi.cn/download/symi-3d-home-skill.zip | [symi-3d-home-skill.zip](./symi-3d-home-skill.zip) |
+| 3D 展厅桥技能包 | https://hasskit.cnsymi.cn/download/symi-ha-showroom-skill.zip | [symi-ha-showroom-skill.zip](./symi-ha-showroom-skill.zip) |
+| 百度网盘（0.1.22，提取码 `nkpv`） | https://pan.baidu.com/s/1Q6trxL8Jit65y_TKGG-Avw?pwd=nkpv | — |
+
+### Agent / API 入口（设备局域网内）
+
+- 装好并启动后，HA 面板与 Agent 接口在同一局域网：`http://<设备IP>:8123/`；Agent 令牌从 App 首页「Agent 接入」卡片复制。
+- 常用端点：`/symi/agent/info`、`/symi/agent/log`、`/symi/ha/states`、`/symi/ha/integrations`、`/symi/ha/service`、`/symi/matter`、`/symi/tts`、`/symi/voice/status`、`/symi/voice/ask`；3D Home 与展厅桥端点见下文「Agent（技能包 + 局域网接口）」。
+- 配套容器化方案：[symi-ha-stack](https://github.com/symi-daguo/symi-ha-stack)（GitHub 仓库）。
+- dsh-go（通用 Android Agent）：GitHub Releases https://github.com/ccch1mneyyy/dsh-Go/releases/latest 。
+
+### 图片与图标
+
+| 资源 | 地址 | 实测状态 |
+|---|---|---|
+| 品牌图标（页面图标与 `og:image` 同图） | https://hasskit.cnsymi.cn/icon-512.png | 200 · image/png · 286,878 字节 · 512×512 RGBA |
+
+> 备注：`/download/` 目录列表已关闭（403），请使用上表直链；官网 dsh-go 卡片另列的 `go.dshtui.com/download` 当前域名解析失败（NXDOMAIN），暂不可访问，请以 GitHub Releases 入口为准。
+
+---
+
 ## 1. 下载（官网为准）
 
 > APK 约 551.4 MiB（578,203,243 字节），超过 GitHub 单文件 100 MB 限制，**不在本仓库存放**——请从官网直链或官方网盘下载。
-> 本页所有版本、大小与 SHA-256 已于 2026-12-25 与官网页及下载文件逐项核对一致。
+> 本页所有版本、大小与 SHA-256 已于 2026-12-26 与官网页及下载文件逐项核对一致。
 
 - **官网（下载总页）**：https://hasskit.cnsymi.cn/
 - **直接下载 APK（0.1.22，官网服务器直链）**：https://hasskit.cnsymi.cn/download/symi-hasskit-0.1.22.apk
@@ -37,7 +84,7 @@
 | `symi-3d-home-skill.zip` | 5,970 字节（5.8 KiB） | `4a8e5cafd9fa4a99a4ee4c788aaae4f720ef2fcd9c871d0cfb6317f9a55b6e9d` |
 | `symi-ha-showroom-skill.zip` | 5,558 字节（5.4 KiB） | `7d8696947c1009875bec5604b9363e22d1c733a12f1dbc95441dd39895c6624a` |
 
-> 安装包采用固定签名证书，覆盖安装可保留 `state/` 中的 HA 配置、Matter 配对、token 与运行数据；**不要卸载旧版**。官网已移除 0.1.21 / 0.1.20 直链（实测 404），请下载 0.1.22。
+> 安装包采用固定签名证书，覆盖安装可保留 `state/` 中的 HA 配置、Matter 配对、token 与运行数据；**不要卸载旧版**。官网已移除 0.1.21 / 0.1.20 直链，0.1.23 直链亦不存在（2026-12-26 实测均 404），请下载 0.1.22。
 
 ---
 
