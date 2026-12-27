@@ -21,9 +21,9 @@
 - **未开源项目**：入口是本仓库内的同名项目文件夹；文件夹里的 `README.md` 写清下载与使用方式。能放进仓库的文件（APK、Chrome 插件、技能包等）直接放在文件夹里点击即可下载；超过仓库限制的大文件给出官网下载地址（官网为最新版本的发布入口）。
 - 下载前先核对项目页标注的版本号与 SHA-256（项目页提供时）；开源项目请同时阅读仓库 `LICENSE`。
 
-**官网与在线预览（2026-12-26 实测）**
+**官网与在线预览（2026-12-27 实测）**
 
-> 下表链接与图片资源均于 2026-12-26 实测可访问（HTTP 200）；数字人语音语料与 smarthome-ai-workspace 暂无独立官网、在线演示或公开截图，入口为 GitHub 仓库 README 与 Releases。品牌主站 https://www.cnsymi.cn/ 目前只挂 Open Smart Space 与 DeskCap 两个开源项目预览页，其余子路径会回落主站首页，不作为官网。
+> 下表链接与图片资源均于 2026-12-27 实测可访问（HTTP 200）；数字人语音语料与 smarthome-ai-workspace 暂无独立官网、在线演示或公开截图，入口为 GitHub 仓库 README 与 Releases。品牌主站 https://www.cnsymi.cn/ 目前只挂 Open Smart Space 与 DeskCap 两个开源项目预览页，其余子路径会回落主站首页，不作为官网。
 
 | 项目 | 官网 / 在线预览 | 演示、图片与下载入口 | 说明 |
 |---|---|---|---|
@@ -34,12 +34,12 @@
 | smarthome-ai-workspace | 暂无 | 入口：[GitHub 仓库](https://github.com/symi-daguo/smarthome-ai-workspace) 与 [Releases](https://github.com/symi-daguo/smarthome-ai-workspace/releases)（v1.7.23 桌面包 + `SHA256SUMS.txt`） | 无演示站与截图 |
 | DeskCap | [宣传页](https://www.cnsymi.cn/deskcap/) | 5 张界面 SVG，代表图：[工作台深色](https://www.cnsymi.cn/deskcap/assets/workbench-dark.svg) · [输入法](https://www.cnsymi.cn/deskcap/assets/ime.svg)；下载走 GitHub Releases v1.0.8（附 `SHA256SUMS.txt`） | 纯静态页面，无外部脚本与统计；5 张界面 SVG 均已脱敏并用于展示 |
 
-**Agent 部署速查（2026-12-26 已对齐当前版本）**
+**Agent 部署速查（2026-12-27 已对齐当前版本）**
 - **Open Smart Space 1.1.7**：在线预览见 https://www.cnsymi.cn/open-smart-space/ ；部署 `git clone https://github.com/symi-daguo/open-smart-space.git` → 前置 Docker、JDK 25、Node ≥ 26、pnpm ≥ 12.18；按 README「快速开始（本地 Docker）」构建后端 / 前端后执行 `cd deploy/local && bash up.sh && bash verify.sh`（本地访问 `http://127.0.0.1:28081/`，演示账号 `admin / admin123`，生产必须改密）；生产部署按 `deploy/prod/README.md` 与 `docs/deployment.md`。
 - **数字人语音语料 0.1.7**：`git clone https://github.com/symi-daguo/digital-human-corpus.git` → 按 README「三、构建与安装」先装 Mac 端（模型清单见 `docs/deployment.md`），再装 Android 手机端；桌面安装包见仓库 Releases（最新 `desktop-v0.1.7`，含 AppImage / deb / Windows exe）；仓库不提供训练脚本、训练数据或模型权重。
 - **smarthome-ai-workspace 1.7.23**：`git clone https://github.com/symi-daguo/smarthome-ai-workspace.git` → 二选一：① Releases 下载桌面包（macOS arm64 / Windows x64，当前为未签名 `-unsigned` 构建，Linux 走 Docker），下载后用 `SHA256SUMS.txt` 核对；② Docker 自部署（`cp .env.example .env` 填好密钥后 `docker compose up -d --build`，前端 5173；生产务必改种子管理员口令并保持关闭注册）。
 - **DeskCap 1.0.8（DeskCapIME 1.0.3）**：`git clone https://github.com/symi-daguo/deskcap.git` → 按仓库 README 从 Releases 安装桌面端（macOS dmg / Windows x64 exe，Windows 需先装 WebView2）与输入法（DeskCapIME.zip；自研代码 MIT，Rime 词库 LGPL-3.0）；安装后 `curl http://127.0.0.1:8765/health` 返 200，局域网 Agent 读 `/status` 等接口需 App 内展示的 Bearer 令牌。在线宣传页：https://www.cnsymi.cn/deskcap/
-- **SYMI 远程协助 V1.2.32**：按 [`symi-remote-assist/README.md`](./symi-remote-assist/README.md) 下载 APK / Chrome 插件 / 技能包（官网同版，大小与 SHA-256 已核对）；师傅码、控制台账号、Agent 密钥需先联系客服开通；安装后在 App 设置页「关于」、控制台 `/health` 与扩展 popup 验证版本；使用指南与在线演示见 https://relay.gw.cnsymi.cn/guide 与 https://relay.gw.cnsymi.cn/demo/ 。
+- **SYMI 远程协助 V1.2.32**：按 [`symi-remote-assist/README.md`](./symi-remote-assist/README.md) 下载 APK / Chrome 插件 / 技能包（官网同版，大小与 SHA-256 于 2026-12-27 复核一致）；师傅码、控制台账号、Agent 密钥需先联系客服开通；安装后在 App 设置页「关于」、控制台 `/health` 与扩展 popup 验证版本；使用指南与在线演示见 https://relay.gw.cnsymi.cn/guide 与 https://relay.gw.cnsymi.cn/demo/ 。
 - **SYMI HASSKIT 0.1.22**：按 [`hasskit/README.md`](./hasskit/README.md) 下载 APK 与三个技能包（官网 https://hasskit.cnsymi.cn/ 0.1.22，旧版直链已 404；覆盖安装保留数据）。
 - 部署前先读对应项目页 / 仓库 README 的当前版本说明；如果本地缓存与页面版本不一致，以仓库默认分支与项目页标注为准。
 
