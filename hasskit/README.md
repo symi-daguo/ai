@@ -4,7 +4,7 @@
 
 - **一句话**：在 Android 手机 / 平板 / 电视盒子上用单个 APK 部署并守护 Home Assistant Core——首次打开自动解包运行环境，局域网访问 `http://<IP>:8123` 面板，内置 Matter 桥、3D Home 桥（3D 展厅 / 场景绑定）、米家场景同步与小爱语音助手 · 语音桥，支持遥控器操作。
 - **状态**：未开源（闭源）｜免费提供给伙伴与客户使用
-- **版权与许可**：版权归 安徽肆米智能科技有限公司（亖米 / SYMI）所有；免费提供给伙伴与客户使用，无付费门槛，禁止出售、出租、付费分发、二次分发和反向工程。
+- **版权与许可**：版权归 安徽肆米智能科技有限公司（亖米 / SYMI）所有；免费提供给伙伴与客户使用，不进行销售；允许个人或企业内部部署、二次开发、教学演示与非商业原样转发（需保留来源与声明）；禁止出售、出租、付费分发或隐瞒来源的收费服务；不授予商标使用许可。完整条款见 [官网免费使用与合规声明](https://hasskit.cnsymi.cn/compliance.html)。
 - **视频关键词**：Home Assistant · HA · hasskit · HASSKIT · 手机装 HA · 电视盒子装 HA · 单 APK 部署 HA · Matter 桥 · 3D Home · 3D 展厅 · 3D 空间包 · 米家场景同步 · symi_showroom · 小爱语音助手 · 语音桥 · 语音控 HA · 扫码授权 · 账号音箱多选 · 原生静音 · 本地 TTS · dsh-go · 智能家居中枢
 - **支持平台**：Android 8.0+（arm64-v8a）；手机 / 平板 / Android TV / 电视盒子；已真机验证 Android 17（Redmi / HyperOS）
 - **当前版本**：0.1.22（官网当前可下载）。
@@ -16,13 +16,15 @@
 
 ## 官网与在线预览（2026-12-28 复核）
 
-> 下表 URL 均于 2026-12-28 复核：状态码、Content-Type 与大小已核对；图片资源 HTTP 200 且为 `image/*`、字节数非 0。
+> 下表 URL 均于 2026-12-28 复核：状态码、Content-Type 与大小已核对；图片资源 HTTP 200 且为 `image/*`、字节数非 0。官网首页、能力页与合规页与仓库 `site/` 下对应文件逐字节一致。
 
 ### 官网与页面锚点
 
 | 入口 | 地址 | 实测状态 |
 |---|---|---|
-| 官网首页（下载总页，当前 0.1.22） | https://hasskit.cnsymi.cn/ | 200 · text/html · 29,782 字节 |
+| 官网首页（下载总页，当前 0.1.22） | https://hasskit.cnsymi.cn/ | 200 · text/html · 36,023 字节 |
+| 能力与优势（在线讲解页） | https://hasskit.cnsymi.cn/capabilities.html | 200 · text/html · 71,693 字节；小爱接入、Matter、两种 Agent 联动、实测数据与边界 |
+| 免费使用与合规声明 | https://hasskit.cnsymi.cn/compliance.html | 200 · text/html · 26,247 字节；免费许可、第三方组件、商标独立性、隐私与免责声明 |
 | 能力介绍 | https://hasskit.cnsymi.cn/#features | 200（首页锚点 `#features`） |
 | 使用要求 | https://hasskit.cnsymi.cn/#requirements | 200（首页锚点 `#requirements`） |
 | 快速开始 | https://hasskit.cnsymi.cn/#quickstart | 200（首页锚点 `#quickstart`） |
@@ -161,12 +163,12 @@ adb shell settings put system start_3rd_app com.symi.hasskit
 - **为什么仓库里没有 APK？** → APK 约 551.4 MiB，超过 GitHub 单文件 100 MB 限制；请从官网直链或百度网盘下载。
 - **百度网盘有吗？** → 有，0.1.22 已上传：https://pan.baidu.com/s/1Q6trxL8Jit65y_TKGG-Avw?pwd=nkpv （提取码 `nkpv`，文件名 `symi-hasskit-0.1.22.apk`），与服务器直链为同一构建。
 - **小米 / HyperOS 覆盖安装被拦截？** → 不要在系统设置里卸载旧版；按提示完成「验证身份」后继续覆盖安装即可保留 `state/` 数据。
-- **有源码吗？** → 未开源。本项目免费提供给伙伴与客户自用；未经书面许可不得再分发、出售、出租或反向工程。
+- **有源码吗？** → 未开源，代码仓库为私有；仅提供编译好的 APK 与配套技能包。允许个人 / 企业内部部署、二次开发（配置、集成、自动化与场景扩展）、教学演示与非商业原样转发（保留来源与声明）；完整边界见 [官网免费使用与合规声明](https://hasskit.cnsymi.cn/compliance.html)。
 - **扫码后停在二维码页、或要求填写序列号 / DID？** → 这是 0.1.21 及更早版本的交互；升级到 0.1.22 后，扫码成功会自动进入「已授权」并直接列出账号音箱供多选保存。若音箱列表为空，先确认扫码的是绑定音箱的小米账号，再点「刷新列表」。
 - **3D Home 桥怎么用？** → 升级到 0.1.22，HA 就绪后打开侧栏 `SYMI 3D Home`（`/symi-3d`），导入 SYMI 本地交付的集成 zip 与项目包；同时把 `symi-3d-home-skill.zip` 装到 Agent；切换项目与确认绑定需显式确认。0.1.21 起重启后 3D Home 自动加载。
 - **米家场景同步是什么？** → 0.1.19+ 内置 `symi_showroom`：扫码授权后把米家 App 手动场景同步成 HA `scene.*`，可由 HA 原生服务、`/symi/showroom/run` 与 3D Home 的 `ha/actions` 触发；不会写入或改动米家设备本身。
-- **官网还有哪些内容？** → 快速开始、Matter 桥步骤、3D Home 桥、小爱语音桥、Agent 接入（含 dsh-go）、下载与校验、技能包、版本记录。
-- **免费吗？** → 免费提供给伙伴与客户使用；请勿出售、出租、付费分发、二次分发或反向工程。
+- **官网还有哪些内容？** → [能力与优势在线讲解页](https://hasskit.cnsymi.cn/capabilities.html)、[免费使用与合规声明](https://hasskit.cnsymi.cn/compliance.html)、快速开始、Matter 桥步骤、3D Home 桥、小爱语音桥、Agent 接入（含 dsh-go）、下载与校验、技能包、版本记录。
+- **免费吗？** → 免费提供给伙伴与客户使用，不进行销售；允许个人 / 企业内部部署、二次开发、教学演示与非商业原样转发；请勿出售、出租、付费分发，或隐瞒来源提供收费服务；不授予商标使用许可。
 - **HA 面板打不开 / 白屏？** → 检查 WebView 版本（需 Chromium 90+）以及设备是否在同一局域网；更多排障见官网与技能包。
 
 ---
