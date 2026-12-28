@@ -8,6 +8,7 @@
 > 覆盖领域：AI Agent 增效 · 智能家居（Home Assistant / Matter / 米家 MiHome / Mijia / HomeKit / 华为 / 小翼 XIAOYI / KNX / RS485）· 数字人语音语料 · 本机办公采集 · 门店智能家居 AI 工作台。
 > 联动专题：[语料采集 → 智能家居业务联动（2026-12-28）](./docs/语料采集到智能家居业务联动.md)。
 > 项目速读与云端页面：[全部项目云端 HTML 页面、免费许可、部署与二次开发入口（2026-12-28 复核）](./docs/项目速读与云端页面.md)。
+> 商学院讲师课件：[从「个人提效」到「组织见效」· SYMI 智能家居商学院第二期](https://www.cnsymi.cn/lecturer/)（含 5 章课程、6 个项目门店增效地图、Agent 速读摘要与部署顺序）。
 
 | 项目 | 一句话定位 | 视频关键词 / 别名 | 入口（点击进入） | 类型 |
 |---|---|---|---|---|
@@ -32,7 +33,7 @@
 
 **云端 HTML 页面与在线预览（2026-12-28 实测）**
 
-> 下表全部页面于 2026-12-28 复核 HTTP 200；均为静态或服务端 HTML 展示页，无第三方统计或追踪脚本，演示数据为虚构或中性数据，不含真实客户信息、密钥与生产数据。品牌主站 https://www.cnsymi.cn/ 已整合全部 6 个项目入口（4 个开源项目：Open Smart Space、smarthome-ai-workspace、数字人语音语料、DeskCap；2 个免费工具：SYMI HASSKIT、SYMI 远程协助），提供界面缩略图、版本 / 许可标签、项目页与 GitHub / 合规 / 流程看板 / 演示页入口，并保留 SYMI 应用的隐私政策、用户协议与技术支持入口；主站页脚仅保留品牌、客服热线与 ICP 备案号，不显示公司法人主体。各项目独立页面继续维护详细内容。页面仅作**展示、下载与部署说明**。
+> 下表全部页面于 2026-12-28 复核 HTTP 200；均为静态或服务端 HTML 展示页，无第三方统计或追踪脚本，演示数据为虚构或中性数据，不含真实客户信息、密钥与生产数据。品牌主站 https://www.cnsymi.cn/ 已整合全部 6 个项目入口（4 个开源项目：Open Smart Space、smarthome-ai-workspace、数字人语音语料、DeskCap；2 个免费工具：SYMI HASSKIT、SYMI 远程协助），提供界面缩略图、版本 / 许可标签、项目页与 GitHub / 合规 / 流程看板 / 演示页入口，并保留 SYMI 应用的隐私政策、用户协议与技术支持入口；首页另设「第二期讲师课件」入口，页脚提供「商学院课件」链接指向 https://www.cnsymi.cn/lecturer/ 。主站与讲师课件页统一使用官方 SYMI 标识；主站页脚仅保留品牌、客服热线与 ICP 备案号，不显示公司法人主体。各项目独立页面继续维护详细内容。页面仅作**展示、下载与部署说明**。
 
 | 项目 | 云端 HTML 页面 | 页面内容 / 下载入口 | 免费使用与许可要点 |
 |---|---|---|---|
@@ -43,6 +44,7 @@
 | Open Smart Space 1.1.8 | [在线预览](https://www.cnsymi.cn/open-smart-space/) | 11 张本地演示环境实拍 WebP，支持 Tab 切换与点击放大；展示 8 大业务板块、61 个 MCP 工具、241 张数据表；中性演示数据；仓库含本地 Docker 演示数据 | 开源 AGPL-3.0；可免费使用与二次开发，对外提供网络服务须同许可开源 |
 | smarthome-ai-workspace 1.7.24 | [在线预览与下载](https://www.cnsymi.cn/smarthome-ai-workspace/) | 4 张按实际界面结构绘制的 SVG 示意（中性演示数据）；macOS arm64 / Windows x64 安装包与 `SHA256SUMS.txt` 下载；页面写明免费使用、二次开发与 AGPL-3.0-only 义务 | 开源 AGPL-3.0-only；可免费使用与二次开发，对外提供网络服务须同许可开源 |
 | DeskCap 1.0.8（DeskCapIME 1.0.3） | [在线预览与下载](https://www.cnsymi.cn/deskcap/) | 5 张脱敏界面 SVG 示意；国内服务器直链下载（[DMG](https://www.cnsymi.cn/deskcap/download/DeskCap_1.0.8_aarch64.dmg) / [EXE](https://www.cnsymi.cn/deskcap/download/DeskCap_1.0.8_x64-setup.exe) / [DeskCapIME.zip](https://www.cnsymi.cn/deskcap/download/DeskCapIME.zip) / [SHA256SUMS.txt](https://www.cnsymi.cn/deskcap/download/SHA256SUMS.txt)），GitHub Releases 为官方备用源；直链与 Release 逐字节一致 | 自研代码 MIT（Rime 词库 LGPL-3.0）；可免费使用与二次开发，保留版权与第三方许可声明 |
+| 智能家居商学院 · 第二期讲师课件 | [讲师课件](https://www.cnsymi.cn/lecturer/) | 从「个人提效」到「组织见效」：5 章课程（诊断 / 流程 / 岗位 / 组织 / 开始）、6 个项目门店增效地图与部署顺序、Agent 速读摘要（一键复制）、30 秒多做账计算器、宽屏演示模式与来源合规声明；供伙伴、学员与 Agent 学习与部署参考 | 公开课程页，无报名、登录或付费入口；纯静态页面，无第三方统计或追踪脚本；示例与测算为中性演示口径 |
 
 **Agent 部署速查（2026-12-28 已对齐当前版本）**
 - **Open Smart Space 1.1.8**：在线预览 https://www.cnsymi.cn/open-smart-space/ ；部署 `git clone https://github.com/symi-daguo/open-smart-space.git` → 前置 Docker、JDK 25、Node ≥ 26、pnpm ≥ 12.18；按 README「快速开始（本地 Docker）」构建后端 / 前端后执行 `cd deploy/local && bash up.sh && bash verify.sh`（本地访问 `http://127.0.0.1:28081/`，演示账号 `admin / admin123`，生产必须改密）；生产部署按 `deploy/prod/README.md` 与 `docs/deployment.md`；二次开发（61 个 MCP 工具、业务模块）见 `docs/agent-mcp.md`、`docs/modules.md` 与 `docs/architecture.md`；1.1.8 数据库迁移为 `backend/sql/migrations/1.1.8.sql`（全库仍 241 张表）。
