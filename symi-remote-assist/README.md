@@ -13,7 +13,7 @@
 
 | 入口 | 地址 | 说明 |
 |---|---|---|
-| SYMI 主站 | https://cnsymi.cn/ | 品牌与其他项目入口 |
+| SYMI 主站 | https://www.cnsymi.cn/ | 品牌与全部 6 个项目总入口（含 SYMI 远程协助卡片与指南 / 流程看板 / 演示页 / 条款入口） |
 | 使用指南 | https://relay.gw.cnsymi.cn/guide | 安装、角色流程与 Agent 协作说明 |
 | 图文学习页（别名） | https://relay.gw.cnsymi.cn/learn | 与 `/guide` 同一页面（`relay/learn.html`），保留旧链接访问 |
 | 控制台 | https://relay.gw.cnsymi.cn/console | 师傅登录、认领客户码、查看协助记录（需客服开通账号） |
@@ -29,7 +29,7 @@
 | 演示视频（MP4） | https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.mp4 | 主流程演示视频（录制于 2026-12-14，演示界面为旧版本，最新界面以使用指南为准） |
 | 演示视频（WebM） | https://relay.gw.cnsymi.cn/demo/SYMI-demo-20261214.webm | 同上视频的 WebM 版本（同为旧版界面，最新界面以使用指南为准） |
 
-> 品牌主站 https://www.cnsymi.cn/ 汇总了 4 个开源项目预览页（数字人语音语料、Open Smart Space、smarthome-ai-workspace、DeskCap）；与 SYMI 远程协助互不依赖。全部项目速读与云端入口见 [总目录](../README.md) 与 [项目速读与云端页面](../docs/项目速读与云端页面.md)。
+> 品牌主站 https://www.cnsymi.cn/ 已整合全部 6 个项目入口（4 个开源项目 + SYMI HASSKIT + SYMI 远程协助），提供界面缩略图、版本与许可标签，以及使用指南、流程看板、演示页、条款与隐私等直达链接；SYMI 远程协助与其他项目互不依赖。全部项目速读与云端入口见 [总目录](../README.md) 与 [项目速读与云端页面](../docs/项目速读与云端页面.md)。
 >
 > 说明：演示视频录制于 2026-12-14，未覆盖 V1.2.24+ 新界面；最新界面与操作说明请以线上使用指南和流程看板为准。
 

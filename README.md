@@ -32,10 +32,11 @@
 
 **云端 HTML 页面与在线预览（2026-12-28 实测）**
 
-> 下表全部页面于 2026-12-28 复核 HTTP 200；均为静态或服务端 HTML 展示页，无第三方统计或追踪脚本，演示数据为虚构或中性数据，不含真实客户信息、密钥与生产数据。品牌主站 https://www.cnsymi.cn/ 汇总 4 个开源项目入口（数字人语音语料、Open Smart Space、smarthome-ai-workspace、DeskCap）；HASSKIT 与 SYMI 远程协助使用各自官网 / 指南页。页面仅作**展示、下载与部署说明**。
+> 下表全部页面于 2026-12-28 复核 HTTP 200；均为静态或服务端 HTML 展示页，无第三方统计或追踪脚本，演示数据为虚构或中性数据，不含真实客户信息、密钥与生产数据。品牌主站 https://www.cnsymi.cn/ 已整合全部 6 个项目入口（4 个开源项目：Open Smart Space、smarthome-ai-workspace、数字人语音语料、DeskCap；2 个免费工具：SYMI HASSKIT、SYMI 远程协助），提供界面缩略图、版本 / 许可标签、项目页与 GitHub / 合规 / 流程看板 / 演示页入口，并保留 SYMI 应用的隐私政策、用户协议与技术支持入口；主站页脚仅保留品牌、客服热线与 ICP 备案号，不显示公司法人主体。各项目独立页面继续维护详细内容。页面仅作**展示、下载与部署说明**。
 
 | 项目 | 云端 HTML 页面 | 页面内容 / 下载入口 | 免费使用与许可要点 |
 |---|---|---|---|
+| 品牌主站（6 个项目总入口） | [www.cnsymi.cn](https://www.cnsymi.cn/) | 4 个开源项目 + 2 个免费工具的统一入口：界面缩略图、版本与许可标签、项目页主按钮，GitHub / 能力与合规 / 流程看板 / 演示页 / 条款与隐私次入口；另含 SYMI 应用隐私政策、用户协议、技术支持入口 | 入口汇总页；纯静态 HTML，无第三方统计或追踪脚本；演示截图均为虚构或中性演示数据；页脚仅保留品牌、客服热线与备案号 |
 | SYMI 远程协助 V1.2.32 | [使用指南](https://relay.gw.cnsymi.cn/guide) · [流程看板](https://relay.gw.cnsymi.cn/flow) · [演示页](https://relay.gw.cnsymi.cn/demo/) · [条款与隐私](https://relay.gw.cnsymi.cn/legal) | 安装步骤、角色流程、6 张自绘 SVG 特色图、演示视频（录制于 2026-12-14，演示界面为旧版本，最新界面以使用指南为准）与下载入口；控制台 `/console` 需客服开通；`/health` 与 `/api/ota/latest` 均为 V1.2.32；`/learn` 为使用指南同页别名 | 未开源；对合作师傅及其服务的客户免费开放，无付费门槛；禁止转售、出租、付费分发、二次分发和反向工程 |
 | SYMI HASSKIT 0.1.22 | [官网首页](https://hasskit.cnsymi.cn/) · [能力与优势](https://hasskit.cnsymi.cn/capabilities.html) · [免费使用与合规声明](https://hasskit.cnsymi.cn/compliance.html) | 0.1.22 APK 与三个技能包官网直链（项目页附 SHA-256）；在线能力讲解（小爱接入、Matter、两种 Agent 联动、实测与边界）；免费许可、第三方商标、隐私与免责声明；官网与仓库 `site/` 逐字节一致 | 未开源；免费提供给伙伴与客户，不销售；允许个人 / 企业内部部署、二次开发、教学演示与非商业原样转发（保留来源与声明）；禁止出售、出租、付费分发或隐瞒来源收费；不授予商标许可 |
 | 数字人语音语料 0.1.12 | [在线预览与下载](https://www.cnsymi.cn/digital-human-corpus/) | 界面示意（虚构演示数据）、Android arm64 APK 与桌面端下载、`SHA256SUMS.txt` 与校验值、合规提示；下载提供 GitHub 官方源与第三方加速线路（页面已标注非官方托管，请核对 SHA-256） | 开源 AGPL-3.0；可免费使用与二次开发，对外提供网络服务须同许可开源 |
