@@ -9,7 +9,7 @@
 - **支持平台**：客户：Android 手机 / 平板 / 电视盒子；师傅：Windows / macOS 的 Chrome（>= 116）
 - **当前版本**：V1.2.32
 
-## 官网与在线预览（2026-12-27 实测均可访问）
+## 官网与在线预览（2026-12-28 复核均可访问）
 
 | 入口 | 地址 | 说明 |
 |---|---|---|
@@ -95,7 +95,7 @@
 - 单页 Skill：https://relay.gw.cnsymi.cn/guide/skill.md
 - 客户版技能（客户自助，可选）：https://relay.gw.cnsymi.cn/guide/customer-skill.md
 
-> 版本号以官网后续发布为准；本文件夹里的 V1.2.32 三个文件与官网当前版本（`/guide/apk`、`/guide/extension`、`/guide/skill.zip`）版本、大小及 SHA-256 于 2026-12-27 复核一致。
+> 版本号以官网后续发布为准；本文件夹里的 V1.2.32 三个文件与官网当前版本（`/guide/apk`、`/guide/extension`、`/guide/skill.zip`）版本、大小及 SHA-256 于 2026-12-28 复核一致。
 
 ### 下载后核对（V1.2.32）
 
